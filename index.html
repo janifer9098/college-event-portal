@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CampusVibe — the official college festival event portal." />
+  <title>CampusVibe | College Fest 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CampusVibe home"><span class="brand-mark">C</span> campus<span>vibe.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#register">Register now <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> THE BIGGEST CAMPUS CELEBRATION</p>
+        <h1>Make noise.<br><span>Make memories.</span></h1>
+        <p class="hero-copy">Three days. Endless experiences. One unforgettable campus festival. Your next favourite memory starts here.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#events">Explore events <span>↗</span></a><a class="btn btn-ghost" href="#schedule">View schedule <span>↓</span></a></div>
+        <div class="hero-meta"><div><strong>03</strong><span>Days of fun</span></div><i></i><div><strong>20+</strong><span>Events</span></div><i></i><div><strong>1K+</strong><span>Participants</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Festival celebration illustration"><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-card card-top">✦ &nbsp; CREATE</div><div class="art-card card-bottom">YOUR MOMENT &nbsp; ↗</div><div class="art-center"><span>FEST</span><strong>’26</strong><small>LET'S GO!</small></div><span class="spark spark-a">✳</span><span class="spark spark-b">✦</span><span class="spark spark-c">✳</span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Festival highlights"><div> MUSIC <b>✳</b> CREATIVITY <b>✳</b> COMPETITION <b>✳</b> COMMUNITY <b>✳</b> GOOD VIBES <b>✳</b> MUSIC <b>✳</b> CREATIVITY <b>✳</b> COMPETITION <b>✳</b> COMMUNITY <b>✳</b> GOOD VIBES <b>✳</b></div></section>
+
+    <section class="section events-section" id="events">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR THING</p><h2>Events worth<br><span>showing up for.</span></h2></div><p class="section-intro">From the spotlight to the playing field, there's a place for every kind of talent. Pick your stage.</p></div>
+      <div class="filter-row" id="eventFilters"><button class="filter active" data-filter="all">All events</button><button class="filter" data-filter="Cultural">Cultural</button><button class="filter" data-filter="Technical">Technical</button><button class="filter" data-filter="Sports">Sports</button><button class="filter" data-filter="Creative">Creative</button></div>
+      <div class="event-grid" id="eventGrid">
+        <article class="event-card event-purple" data-category="Cultural"><div class="event-visual visual-dance"><span>01 / STAGE</span><strong>MOVE<br>YOUR<br>WAY.</strong><i>♫</i></div><div class="event-info"><div><span class="category">CULTURAL</span><h3>Battle of Beats</h3><p>Solo & group dance showdown</p></div><span class="event-arrow">↗</span></div><div class="event-foot"><span>25 JAN · 11:00 AM</span><span>MAIN AUDITORIUM</span></div></article>
+        <article class="event-card event-orange" data-category="Technical"><div class="event-visual visual-code"><span>02 / INNOVATE</span><strong>THINK.<br>BUILD.<br>REPEAT.</strong><i>⌘</i></div><div class="event-info"><div><span class="category">TECHNICAL</span><h3>CodeSprint</h3><p>Build solutions under pressure</p></div><span class="event-arrow">↗</span></div><div class="event-foot"><span>25 JAN · 01:00 PM</span><span>COMPUTER LAB 2</span></div></article>
+        <article class="event-card event-green" data-category="Sports"><div class="event-visual visual-sport"><span>03 / GAME ON</span><strong>PLAY<br>LIKE<br>A PRO.</strong><i>◉</i></div><div class="event-info"><div><span class="category">SPORTS</span><h3>Campus Cup</h3><p>Bring your team. Bring the energy.</p></div><span class="event-arrow">↗</span></div><div class="event-foot"><span>26 JAN · 09:00 AM</span><span>SPORTS GROUND</span></div></article>
+        <article class="event-card event-blue" data-category="Creative"><div class="event-visual visual-art"><span>04 / CREATE</span><strong>SEE IT.<br>FRAME IT.<br>SHARE IT.</strong><i>✳</i></div><div class="event-info"><div><span class="category">CREATIVE</span><h3>Frame the Fest</h3><p>Photography & visual storytelling</p></div><span class="event-arrow">↗</span></div><div class="event-foot"><span>26 JAN · 02:00 PM</span><span>ARTS BLOCK</span></div></article>
+      </div>
+    </section>
+
+    <section class="register-section" id="register"><div class="register-copy"><p class="eyebrow">YOUR TURN TO SHINE</p><h2>Don't just hear<br>about it. <span>Be there.</span></h2><p>Choose an event, enter your details, and you're on the list. See you at the fest!</p><div class="register-note"><span>✳</span><div><strong>Open to all students</strong><small>Use your active college email for registration.</small></div></div></div>
+      <form class="registration-form" id="registrationForm"><div class="form-title"><span>FEST ’26 · PARTICIPANT FORM</span><span>01 — 04</span></div><h3>Save your spot.</h3><p class="form-subtitle">All fields marked * are required.</p>
+        <label for="fullName">Full name *</label><input id="fullName" name="fullName" type="text" placeholder="e.g. Aditi Sharma" required minlength="2" />
+        <div class="form-two"><div><label for="email">College email *</label><input id="email" name="email" type="email" placeholder="you@college.edu" required /></div><div><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="10-digit number" pattern="[0-9]{10}" required /></div></div>
+        <label for="college">College / department *</label><input id="college" name="college" type="text" placeholder="Your college or department" required />
+        <label for="eventChoice">Choose your event *</label><select id="eventChoice" name="eventChoice" required><option value="">Select an event</option><option>Battle of Beats</option><option>CodeSprint</option><option>Campus Cup</option><option>Frame the Fest</option></select>
+        <label class="check-label"><input type="checkbox" required /> <span>I confirm that the details above are correct.</span></label>
+        <button class="btn btn-primary submit-btn" type="submit">Complete registration <span>↗</span></button><p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section schedule-section" id="schedule"><div class="section-heading"><div><p class="eyebrow">PLAN YOUR DAY</p><h2>Three days.<br><span>One big story.</span></h2></div><p class="section-intro">A quick look at what's happening. Event timings are illustrative and can be updated by the organisers.</p></div>
+      <div class="schedule-list"><div class="schedule-day"><div class="day-label"><strong>25</strong><span>JAN · DAY 01</span></div><div class="day-events"><div><time>10:00 AM</time><strong>Opening ceremony</strong><span>Main stage</span></div><div><time>11:00 AM</time><strong>Battle of Beats</strong><span>Main auditorium</span></div><div><time>01:00 PM</time><strong>CodeSprint</strong><span>Computer lab 2</span></div></div></div><div class="schedule-day"><div class="day-label"><strong>26</strong><span>JAN · DAY 02</span></div><div class="day-events"><div><time>09:00 AM</time><strong>Campus Cup</strong><span>Sports ground</span></div><div><time>12:00 PM</time><strong>Food & culture zone</strong><span>Central lawn</span></div><div><time>02:00 PM</time><strong>Frame the Fest</strong><span>Arts block</span></div></div></div><div class="schedule-day"><div class="day-label"><strong>27</strong><span>JAN · DAY 03</span></div><div class="day-events"><div><time>10:00 AM</time><strong>Open mic</strong><span>Amphitheatre</span></div><div><time>03:00 PM</time><strong>Prize distribution</strong><span>Main stage</span></div><div><time>05:00 PM</time><strong>Closing celebration</strong><span>Central lawn</span></div></div></div></div>
+    </section>
+
+    <section class="gallery-section" id="gallery"><div class="section gallery-heading"><div><p class="eyebrow">THE VIBE CHECK</p><h2>Moments that<br><span>stay with you.</span></h2></div><p class="section-intro">A festival is more than a schedule. It's the people, the energy, and the stories you take home.</p></div><div class="gallery-grid"><div class="gallery-tile gallery-one"><span>01 / THE CROWD</span><strong>ALL<br>TOGETHER.</strong><i>✳</i></div><div class="gallery-tile gallery-two"><span>02 / THE STAGE</span><strong>FEEL<br>THE BEAT.</strong><i>♫</i></div><div class="gallery-tile gallery-three"><span>03 / THE IDEAS</span><strong>MAKE<br>IT HAPPEN.</strong><i>⌘</i></div></div></section>
+
+    <section class="contact-section" id="contact"><div><p class="eyebrow">NEED A HAND?</p><h2>Let's make it<br><span>happen.</span></h2><p>Questions about registration, event rules, or volunteering? Reach out to the organising team.</p></div><div class="contact-details"><div><span>EMAIL</span><a href="mailto:fest@yourcollege.edu">fest@yourcollege.edu ↗</a></div><div><span>PHONE</span><a href="tel:+910000000000">+91 00000 00000</a></div><div><span>VENUE</span><strong>Your College Campus, India</strong></div></div></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">C</span> campus<span>vibe.</span></a><p>Made for campus. Remembered forever.</p><span>© 2026 CAMPUSVIBE FEST</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
